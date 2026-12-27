@@ -1,5 +1,4 @@
-// Station and label positions: LTA Chinese SM_CH_(Ver210726)_CCL6; real eight-direction label anchors.
-// Label offsets allow for the custom sign sizes. Code/name/fare-area identities are preserved.
+// LTA Chinese station positions; TEL5 / DTL3e opened 2026-12-26.
 const stationsData = {
   "NS1": {
     "type": "tsf",
@@ -3470,7 +3469,7 @@ const stationsData = {
     "stationCodes": "DT32"
   },
   "TE30": {
-    "type": "no",
+    "type": "dot",
     "x": 2918.133,
     "y": 1345.899,
     "cn": "勿洛南",
@@ -3485,14 +3484,11 @@ const stationsData = {
       "勿洛南",
       "Bedok South"
     ],
-    "construction": {
-      "project": "汤东线第五阶段",
-      "plannedOpening": "2026-12-26"
-    },
-    "stationCodes": "TE30"
+    "stationCodes": "TE30",
+    "openingDate": "2026-12-26"
   },
   "TE31": {
-    "type": "no",
+    "type": "tsf",
     "x": 2994.223,
     "y": 1269.643,
     "cn": "双溪勿洛",
@@ -3509,14 +3505,11 @@ const stationsData = {
       "Sungei Bedok",
       "TE31 / DT37"
     ],
-    "construction": {
-      "project": "汤东线第五阶段及滨海市区线延长段",
-      "plannedOpening": "2026-12-26"
-    },
-    "stationCodes": "TE31 / DT37"
+    "stationCodes": "TE31 / DT37",
+    "openingDate": "2026-12-26"
   },
   "DT36": {
-    "type": "no",
+    "type": "dot",
     "x": 3055.292,
     "y": 1208.677,
     "cn": "锡林",
@@ -3531,11 +3524,8 @@ const stationsData = {
       "锡林",
       "Xilin"
     ],
-    "construction": {
-      "project": "滨海市区线延长段",
-      "plannedOpening": "2026-12-26"
-    },
-    "stationCodes": "DT36"
+    "stationCodes": "DT36",
+    "openingDate": "2026-12-26"
   },
   "SENTOSA_VIVO": {
     "type": "dot",
